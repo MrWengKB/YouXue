@@ -21,7 +21,7 @@ for i, (name, _) in enumerate(chapters):
     path = ROOT / name
     old = path.read_text(encoding="utf-8")
     nav = ('<nav class="nav">' + link("prev", "上一章", i - 1)
-           + '<a class="toc" href="./">目錄</a>' + link("next", "下一章", i + 1) + '</nav>')
+           + '<a class="toc" href="./"><img src="img/title.png?v=2" alt="目錄" width="1600" height="409"></a>' + link("next", "下一章", i + 1) + '</nav>')
     new, n = re.subn(r'<nav class="nav">.*?</nav>', lambda m: nav, old, flags=re.S)
     if n != 2:
         raise SystemExit(f"{name}：應有 2 個導覽，實得 {n}")
