@@ -48,3 +48,12 @@ h1 small { font-size: .55em; font-weight: normal; display: block; }
 @media (max-width: 500px) {
   body { padding: .6em; }
 }
+
+/* 章節上下導覽：上一章靠左、目錄居中、下一章靠右（由 tools/add_nav.py 產生） */
+.nav { display: grid; grid-template-columns: 1fr auto 1fr; gap: .5em; margin: .8em 0; font-size: .8rem; white-space: nowrap; }
+.nav .prev { grid-column: 1; justify-self: start; }
+.nav .toc { grid-column: 2; }
+.nav .next { grid-column: 3; justify-self: end; }
+@media (max-width: 500px) {
+  .nav { font-size: .64rem; }
+}
