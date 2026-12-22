@@ -32,5 +32,4 @@ h1 small { font-size: .55em; font-weight: normal; }
 .toggle-zhujie[aria-expanded="true"] { background: #3a6ea5; border-color: #3a6ea5; color: #fff; }
 .toggle-diangu[aria-expanded="true"] { background: #a5643a; border-color: #a5643a; color: #fff; }
 .yin { color: #b02a2a; font-size: .65em; font-weight: normal; }
-.page::after { content: "〔" attr(data-page) "〕"; color: #999; font-size: .7rem; font-weight: normal; }
 .todo { color: #999; }
