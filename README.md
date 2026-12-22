@@ -24,6 +24,7 @@
 | --- | --- |
 | `index.html` | 首頁及目錄 |
 | `xu.html` | 鄒序 |
+| `fanli.html` | 本站凡例（連結在首頁最下方） |
 | `j<卷>-<章名拼音>.html` | 各章 |
 | `style.css`、`js/main.js` | 樣式；註典開關與拼音 |
 | `data/pinyin.json` | 非一級字的讀音 |
