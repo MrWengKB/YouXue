@@ -14,7 +14,7 @@ def link(cls, label, i):
     if not 0 <= i < len(chapters):
         return ""
     f, t = chapters[i]
-    return f'<a class="{cls}" href="{f}">{label}：{t}</a>'
+    return f'<span class="{cls}"><a href="{f}">{label}</a>|{t}</span>'
 
 
 for i, (name, _) in enumerate(chapters):
