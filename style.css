@@ -19,6 +19,7 @@ h1 small { font-size: .55em; font-weight: normal; display: block; }
 .home h1 { margin: .4em 0 .6em; }
 .home h1 img { display: block; width: 100%; max-width: 18em; height: auto; margin: 0 auto; }
 .juan ul { list-style: none; padding: 0; }
+.credit { margin-top: 2.5em; font-size: .62em; line-height: 1.6; color: #7a6a5a; }
 .juan a { display: inline-block; min-width: 8em; padding: .3em 1em; border: 1px solid #9e2a2b; border-radius: 6px; font-size: 1.2rem; text-decoration: none; }
 
 /* 章節內文：正文、註、典 */
