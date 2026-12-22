@@ -1,15 +1,30 @@
 body {
-  margin: 0;
-  min-height: 100vh;
-  display: grid;
-  place-items: center;
+  max-width: 40em;
+  margin: 0 auto;
+  padding: 1em;
+  line-height: 2;
   background: #fbf8f1;
   color: #2b2118;
   font-family: "Songti TC", "Noto Serif TC", serif;
-  text-align: center;
+  overflow-wrap: break-word;
 }
-h1 {
-  color: #9e2a2b;
-  font-size: 3rem;
-  letter-spacing: .2em;
-}
+a { color: #9e2a2b; }
+h1, h2 { color: #9e2a2b; line-height: 1.5; }
+h1 small { font-size: .55em; font-weight: normal; }
+
+/* 目錄 */
+.home { text-align: center; }
+.home h1 { font-size: 3rem; letter-spacing: .2em; }
+.juan ul { list-style: none; padding: 0; }
+.juan a { display: inline-block; min-width: 8em; padding: .3em 1em; border: 1px solid #9e2a2b; border-radius: 6px; font-size: 1.2rem; text-decoration: none; }
+
+/* 章節內文：正文、註、典 */
+.zhengwen { font-size: 1.3em; font-weight: bold; margin-top: 1.6em; }
+.zhujie, .diangu { padding: .2em .7em; border-left: 4px solid; }
+.zhujie { border-color: #3a6ea5; background: #eef3f8; }
+.diangu { border-color: #a5643a; background: #f8f1ea; }
+.zhujie::before { content: "註　"; color: #3a6ea5; font-weight: bold; }
+.diangu::before { content: "典　"; color: #a5643a; font-weight: bold; }
+.yin { color: #b02a2a; font-size: .65em; font-weight: normal; }
+.page::after { content: "〔" attr(data-page) "〕"; color: #999; font-size: .7rem; font-weight: normal; }
+.todo { color: #999; }
