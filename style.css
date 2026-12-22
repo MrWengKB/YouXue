@@ -39,9 +39,11 @@ h1 small { font-size: .55em; font-weight: normal; display: block; }
 .todo { color: #999; }
 
 /* 非一級字字下拼音（做法同詩經網站） */
-.zhengwen { line-height: 2.55; }
-.zhengwen ruby { ruby-position: under; -webkit-ruby-position: after; ruby-align: center; }
-.zhengwen rt { font-family: -apple-system, "Noto Sans", sans-serif; font-size: .48em; font-weight: 400; line-height: 1.15; color: #7a6a5a; padding: 0 .08em; user-select: none; }
+.zhengwen, .xu { line-height: 2.55; }
+.xu { text-indent: 2em; }
+.luokuan { text-align: right; text-indent: 0; }
+:is(.zhengwen, .xu) ruby { ruby-position: under; -webkit-ruby-position: after; ruby-align: center; text-indent: 0; }
+:is(.zhengwen, .xu) rt { font-family: -apple-system, "Noto Sans", sans-serif; font-size: .48em; font-weight: 400; line-height: 1.15; color: #7a6a5a; padding: 0 .08em; user-select: none; }
 
 @media (max-width: 500px) {
   body { padding: .6em; }

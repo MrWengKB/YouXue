@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 class Text(HTMLParser):
-    """收集 p.zhengwen 中的文字，略去紅色小字注音 span.yin。"""
+    """收集 p.zhengwen 與序文 p.xu 中的文字，略去紅色小字注音 span.yin。"""
 
     def __init__(self):
         super().__init__()
@@ -21,7 +21,7 @@ class Text(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         cls = dict(attrs).get("class") or ""
-        if tag == "p" and cls == "zhengwen":
+        if tag == "p" and cls.split()[:1] in (["zhengwen"], ["xu"]):
             self.stack = ["zhengwen"]
             self.lines.append("")
         elif self.stack:
@@ -39,7 +39,7 @@ class Text(HTMLParser):
 known = set((ROOT / "tools/level1.txt").read_text(encoding="utf-8"))
 known |= set(json.loads((ROOT / "data/pinyin.json").read_text(encoding="utf-8")))
 missing = 0
-for page in sorted(ROOT.glob("j*.html")):
+for page in sorted(ROOT.glob("j*.html")) + [ROOT / "xu.html"]:
     parser = Text()
     parser.feed(page.read_text(encoding="utf-8"))
     for line in parser.lines:

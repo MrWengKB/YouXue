@@ -29,10 +29,10 @@ document.querySelectorAll('section.lian').forEach(function (lian) {
   if (zhengwen && bar.children.length) zhengwen.after(bar);
 });
 
-// 正文與增文中的非一級字，於字下加漢語拼音（data/pinyin.json）；紅色小字注音不處理。
+// 正文、增文與序文中的非一級字，於字下加漢語拼音（data/pinyin.json）；紅色小字注音不處理。
 // 個別字在某處讀音不同時，在 HTML 中寫 <span data-py="讀音">字</span>。
 function addPinyin(pinyin) {
-  document.querySelectorAll('.zhengwen').forEach(function (p) {
+  document.querySelectorAll('.zhengwen, .xu').forEach(function (p) {
     var walker = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
     var nodes = [];
     while (walker.nextNode()) {
@@ -63,7 +63,7 @@ function addPinyin(pinyin) {
   });
 }
 
-if (document.querySelector('.zhengwen')) {
+if (document.querySelector('.zhengwen, .xu')) {
   fetch('data/pinyin.json').then(function (res) {
     if (!res.ok) throw new Error(res.status);
     return res.json();
