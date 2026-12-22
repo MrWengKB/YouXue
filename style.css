@@ -1,3 +1,6 @@
+/* 「曰」改用 Shippori Mincho，以免與「日」混淆（做法同紅樓夢網站）。
+   只向 Google Fonts 取「曰」一字，放在字型清單首位；其他字仍用原字型。 */
+@import url("https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&text=%E6%9B%B0&display=swap");
 /* 全站字號為原來的 1.5 倍；其他尺寸以 em／rem 隨之放大 */
 html { font-size: 150%; }
 body {
@@ -7,7 +10,7 @@ body {
   line-height: 2;
   background: #fbf8f1;
   color: #2b2118;
-  font-family: "Songti TC", "Noto Serif TC", serif;
+  font-family: "Shippori Mincho", "Songti TC", "Noto Serif TC", serif;
   overflow-wrap: break-word;
 }
 a { color: #9e2a2b; }
