@@ -16,7 +16,8 @@ h1 small { font-size: .55em; font-weight: normal; display: block; }
 
 /* 目錄 */
 .home { text-align: center; }
-.home h1 { font-size: min(3rem, 18vw); letter-spacing: .1em; }
+.home h1 { margin: .4em 0 .6em; }
+.home h1 img { display: block; width: 100%; max-width: 18em; height: auto; margin: 0 auto; }
 .juan ul { list-style: none; padding: 0; }
 .juan a { display: inline-block; min-width: 8em; padding: .3em 1em; border: 1px solid #9e2a2b; border-radius: 6px; font-size: 1.2rem; text-decoration: none; }
 
