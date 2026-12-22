@@ -12,7 +12,7 @@ body {
 }
 a { color: #9e2a2b; }
 h1, h2 { color: #9e2a2b; line-height: 1.5; }
-h1 small { font-size: .55em; font-weight: normal; white-space: nowrap; }
+h1 small { font-size: .55em; font-weight: normal; display: block; }
 
 /* 目錄 */
 .home { text-align: center; }
