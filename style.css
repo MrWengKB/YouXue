@@ -1,3 +1,5 @@
+/* 全站字號為原來的 1.5 倍；其他尺寸以 em／rem 隨之放大 */
+html { font-size: 150%; }
 body {
   max-width: 40em;
   margin: 0 auto;
@@ -10,11 +12,11 @@ body {
 }
 a { color: #9e2a2b; }
 h1, h2 { color: #9e2a2b; line-height: 1.5; }
-h1 small { font-size: .55em; font-weight: normal; }
+h1 small { font-size: .55em; font-weight: normal; white-space: nowrap; }
 
 /* 目錄 */
 .home { text-align: center; }
-.home h1 { font-size: 3rem; letter-spacing: .2em; }
+.home h1 { font-size: min(3rem, 18vw); letter-spacing: .1em; }
 .juan ul { list-style: none; padding: 0; }
 .juan a { display: inline-block; min-width: 8em; padding: .3em 1em; border: 1px solid #9e2a2b; border-radius: 6px; font-size: 1.2rem; text-decoration: none; }
 
@@ -33,3 +35,12 @@ h1 small { font-size: .55em; font-weight: normal; }
 .toggle-diangu[aria-expanded="true"] { background: #a5643a; border-color: #a5643a; color: #fff; }
 .yin { color: #b02a2a; font-size: .65em; font-weight: normal; }
 .todo { color: #999; }
+
+/* 非一級字字下拼音（做法同詩經網站） */
+.zhengwen { line-height: 2.55; }
+.zhengwen ruby { ruby-position: under; -webkit-ruby-position: after; ruby-align: center; }
+.zhengwen rt { font-family: -apple-system, "Noto Sans", sans-serif; font-size: .48em; font-weight: 400; line-height: 1.15; color: #7a6a5a; padding: 0 .08em; user-select: none; }
+
+@media (max-width: 500px) {
+  body { padding: .6em; }
+}
