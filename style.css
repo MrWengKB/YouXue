@@ -40,6 +40,8 @@ h1 small { font-size: .55em; font-weight: normal; display: block; }
 .toggle-diangu[aria-expanded="true"] { background: #a5643a; border-color: #a5643a; color: #fff; }
 .yin { color: #b02a2a; font-size: .65em; font-weight: normal; }
 .todo { color: #999; }
+/* 站長按語：接在所按的註、典末尾，另起一行 */
+.anyu { display: block; font-size: .85em; color: #4f6b3a; }
 
 /* 非一級字字下拼音（做法同詩經網站） */
 .zhengwen, .xu { line-height: 2.55; }
