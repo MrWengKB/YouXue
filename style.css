@@ -2,13 +2,27 @@
    只向 Google Fonts 取「曰」一字，放在字型清單首位；其他字仍用原字型。 */
 @import url("https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&text=%E6%9B%B0&display=swap");
 /* 全站字號為原來的 1.5 倍；其他尺寸以 em／rem 隨之放大 */
-html { font-size: 150%; }
+html { font-size: 150%; background: #ecdcc0; }
+/* 竹簡背景（固定）與半透明文字區（做法同詩經網站）。
+   背景掛在 html 上：body 有 backdrop-filter，掛在 body 上會跟着頁面捲動。 */
+html::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: #ecdcc0 url("img/bg.jpg") center / cover no-repeat;
+}
 body {
-  max-width: 40em;
-  margin: 0 auto;
+  box-sizing: border-box;
+  width: calc(100% - 1em);
+  max-width: 42em;
+  margin: .5em auto;
   padding: 1em;
   line-height: 2;
-  background: #fbf8f1;
+  background: rgba(255, 252, 245, .68);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+  border-radius: 10px;
   color: #2b2118;
   font-family: "Shippori Mincho", "Songti TC", "Noto Serif TC", serif;
   overflow-wrap: break-word;
@@ -28,8 +42,8 @@ h1 small { font-size: .55em; font-weight: normal; display: block; }
 /* 章節內文：正文、註、典 */
 .zhengwen { font-size: 1.3em; font-weight: bold; margin-top: 1.6em; }
 .zhujie, .diangu { padding: .2em .7em; border-left: 4px solid; }
-.zhujie { border-color: #3a6ea5; background: #eef3f8; }
-.diangu { border-color: #a5643a; background: #f8f1ea; }
+.zhujie { border-color: #3a6ea5; background: rgba(238, 243, 248, .8); }
+.diangu { border-color: #a5643a; background: rgba(248, 241, 234, .8); }
 .zhujie::before { content: "註　"; color: #3a6ea5; font-weight: bold; }
 .diangu::before { content: "典　"; color: #a5643a; font-weight: bold; }
 .toggles { display: flex; gap: .6em; }
