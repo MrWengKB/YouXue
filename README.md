@@ -25,6 +25,7 @@
 | --- | --- |
 | `index.html` | 首頁及目錄 |
 | `xu.html` | 鄒序 |
+| `about.html` | 關於《幼學瓊林》（連結在首頁最下方） |
 | `fanli.html` | 本站凡例（連結在首頁最下方） |
 | `content/<卷>/<卷>-<章>.html` | 各章；章號按首頁目錄次序，如卷一〈天文〉為 `content/1/1-01.html` |
 | `style.css`、`js/main.js` | 樣式；註典開關與拼音 |
