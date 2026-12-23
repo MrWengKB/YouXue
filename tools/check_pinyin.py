@@ -39,7 +39,7 @@ class Text(HTMLParser):
 known = set((ROOT / "tools/level1.txt").read_text(encoding="utf-8"))
 known |= set(json.loads((ROOT / "data/pinyin.json").read_text(encoding="utf-8")))
 missing = 0
-for page in sorted(ROOT.glob("j*.html")) + [ROOT / "xu.html"]:
+for page in sorted(ROOT.glob("content/*/*.html")) + [ROOT / "xu.html"]:
     parser = Text()
     parser.feed(page.read_text(encoding="utf-8"))
     for line in parser.lines:

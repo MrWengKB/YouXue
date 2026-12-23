@@ -1,5 +1,8 @@
 // 幼學瓊林：網站腳本
 
+// 章節頁在 content/<卷>/ 下，資料路徑按本腳本的位置推算
+var pinyinUrl = new URL('../data/pinyin.json', document.currentScript.src);
+
 // 每聯正文下加「註」「典」開關，註文與典故默認收起
 document.querySelectorAll('section.lian').forEach(function (lian) {
   var zhengwen = lian.querySelector('.zhengwen');
@@ -64,7 +67,7 @@ function addPinyin(pinyin) {
 }
 
 if (document.querySelector('.zhengwen, .xu')) {
-  fetch('data/pinyin.json').then(function (res) {
+  fetch(pinyinUrl).then(function (res) {
     if (!res.ok) throw new Error(res.status);
     return res.json();
   }).then(addPinyin).catch(function (error) { console.error('拼音載入失敗', error); });
